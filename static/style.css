@@ -1,47 +1,87 @@
 body {
-    font-family: Arial, sans-serif;
-    background: #f4f6f8;
-    padding: 20px;
-}
-
-h1, h2 {
-    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
 }
 
 .container {
     background: white;
-    padding: 20px;
-    width: 50%;
-    margin: auto;
-    border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 600px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 }
 
-input, select, textarea, button {
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e3c72;
+}
+
+textarea {
     width: 100%;
-    margin-top: 10px;
-    padding: 10px;
+    height: 130px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    resize: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    border-color: #2a5298;
+    box-shadow: 0 0 5px rgba(42, 82, 152, 0.4);
 }
 
 button {
-    background: #007bff;
-    color: white;
+    padding: 10px 18px;
     border: none;
+    border-radius: 6px;
+    margin-top: 12px;
+    margin-right: 10px;
     cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
 }
 
-button:hover {
-    background: #0056b3;
+.generate-btn {
+    background-color: #2a5298;
+    color: white;
 }
 
-#statusList {
-    width: 60%;
-    margin: auto;
+.generate-btn:hover {
+    background-color: #1e3c72;
 }
 
-.status-item {
-    background: white;
-    padding: 15px;
-    margin-top: 10px;
-    border-radius: 5px;
+.save-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.save-btn:hover {
+    background-color: #1e7e34;
+}
+
+.report {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 5px solid #2a5298;
+}
+
+.report h3 {
+    margin-top: 0;
+    color: #1e3c72;
+}
+
+.report b {
+    color: #333;
 }
